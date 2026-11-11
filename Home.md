@@ -31,8 +31,7 @@ def somar(a, b):
 | Celula 3uweygff | infinoto 
 
 - [ ] #2
-- [x] https://github.com/pmsantos-ualg/Conversor-de-Unidades/issues/1
-- [ ] pmsantos-ualg/Conversor-de-Unidades#1
+- [x] [#1 - Título da Tarefa](https://github.com/pmsantos-ualg/Conversor-de-Unidades/issues/1)
 - [ ] teste do icone :tada:
 
 ![Imagem vinda da NET](https://svgsilh.com/svg/1296104.svg)
