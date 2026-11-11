@@ -1,3 +1,6 @@
 ## PÁGINA INICIAL
 ### Welcome to the teste-wiki wiki!
-### **Negrito** Normal
+### <b>Negrito</b> Normal
+### *Itálico*
+
+Isto é um texto normal onde teremos *itálico* e **negrito**
