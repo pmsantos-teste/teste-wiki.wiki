@@ -25,5 +25,13 @@ git comit
 def somar(a, b):
     return a + b
 ```
+| coluna 1 | coluna 2 |
+|:----------:|----------|
+| Celula 1 | Celula 2 |
+| Celula 3uweygff | infinoto 
+
+- [ ] #2
+- [x] https://github.com/pmsantos-ualg/Conversor-de-Unidades/issues/1
+- [ ] teste do icone :tada:
 
 ![Imagem vinda da NET](https://svgsilh.com/svg/1296104.svg)
