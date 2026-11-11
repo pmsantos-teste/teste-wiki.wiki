@@ -4,3 +4,11 @@
 ### *Itálico*
 
 Isto é um texto normal onde teremos *itálico* e **negrito**
+
+* lista 1
+- lista 2
+
+1. numero 1
+1. numero 2
+1. numero 3
+
