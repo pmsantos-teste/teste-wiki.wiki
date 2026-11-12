@@ -14,6 +14,8 @@ Isto é um texto normal onde teremos *itálico* e **negrito**
 
 Eu aprendi usando a [Documentação do GitHub](https://docs.github.com/pt/pages)
 
+Teste Link [segunda página](https://github.com/pmsantos-teste/teste-wiki/wiki/teste-link)
+
 Usar `git status` `git commit` e para mostrar o estado
 ```
 git status
